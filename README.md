@@ -1,7 +1,7 @@
 # Export Market Finder
 
 **F.I.Sh:** Achilov Jasur
-**Guruh:** SRM002-2
+**Guruh:** SRM003-2
 **Mavzu:** Export Market Finder — eksport bozorlarini parallel baholash (C, fork + pipe + pthread)
 **Fan:** Operatsion tizimlar, 4-topshiriq
 
